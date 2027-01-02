@@ -48,6 +48,7 @@ return [
         'is' => 'is_IS',
         'it' => 'it_IT',
         'ja' => 'ja_JP',
+        'kk' => 'kk_KZ',
         'ka' => 'ka_GE',
         'ko' => 'ko_KR',
         'lt' => 'lt_LT',
