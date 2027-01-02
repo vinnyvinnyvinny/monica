@@ -363,6 +363,21 @@ return [
             'number_format' => 'space_comma',
             'flag' => 'linear-gradient(to bottom, #ce2939 0 33%, #fff 33% 66%, #477050 66%)',
         ],
+        'hy_AM' => [
+            'label' => 'Հայերեն',
+            'region' => 'Հայաստան',
+            'currency' => 'amd',
+            'date_format' => 'd.m.Y',
+            'number_format' => 'space_comma',
+            'flag' => 'linear-gradient(to bottom, #d90012 0 33%, #0033a0 33% 66%, #f2a800 66%)',
+            'typography' => [
+                'apostrophe' => "\u{2019}",
+                'quotes' => [
+                    'open' => '«',
+                    'close' => '»',
+                ],
+            ],
+        ],
         'id_ID' => [
             'label' => 'Bahasa Indonesia',
             'region' => 'Indonesia',
@@ -406,6 +421,36 @@ return [
             'flag' => 'radial-gradient(circle at 50% 50%, #bc002d 0 35%, #fff 35%)',
             'name_filing' => [
                 'phonetic_scripts' => ['Hira', 'Kana'],
+            ],
+        ],
+        'ka_GE' => [
+            'label' => 'ქართული',
+            'region' => 'საქართველო',
+            'currency' => 'gel',
+            'date_format' => 'd.m.Y',
+            'number_format' => 'space_comma',
+            'flag' => 'radial-gradient(circle at 21% 20%, #f00 0 6%, transparent 7%), radial-gradient(circle at 79% 20%, #f00 0 6%, transparent 7%), radial-gradient(circle at 21% 80%, #f00 0 6%, transparent 7%), radial-gradient(circle at 79% 80%, #f00 0 6%, transparent 7%), linear-gradient(to right, transparent 43%, #f00 43% 57%, transparent 57%), linear-gradient(to bottom, transparent 40%, #f00 40% 60%, transparent 60%), #fff',
+            'typography' => [
+                'apostrophe' => "\u{2019}",
+                'quotes' => [
+                    'open' => '„',
+                    'close' => '“',
+                ],
+            ],
+        ],
+        'kk_KZ' => [
+            'label' => 'Қазақ тілі',
+            'region' => 'Қазақстан',
+            'currency' => 'kzt',
+            'date_format' => 'd.m.Y',
+            'number_format' => 'space_comma',
+            'flag' => 'radial-gradient(circle at 50% 46%, #fec50c 0 24%, transparent 25%), #00afca',
+            'typography' => [
+                'apostrophe' => "\u{2019}",
+                'quotes' => [
+                    'open' => '«',
+                    'close' => '»',
+                ],
             ],
         ],
         'ko_KR' => [
@@ -474,6 +519,22 @@ return [
             'date_format' => 'd.m.Y',
             'number_format' => 'space_comma',
             'flag' => 'linear-gradient(to bottom, transparent 43%, #00205b 43% 57%, transparent 57%), linear-gradient(to right, transparent 33.5%, #00205b 33.5% 41.5%, transparent 41.5%), linear-gradient(to bottom, transparent 36%, #fff 36% 64%, transparent 64%), linear-gradient(to right, transparent 28%, #fff 28% 47%, transparent 47%), #ba0c2f',
+        ],
+        'ne_NP' => [
+            'label' => 'नेपाली',
+            'region' => 'नेपाल',
+            'currency' => 'npr',
+            'date_format' => 'Y/m/d',
+            'number_format' => 'comma_dot',
+            'numbers' => 'latn',
+            'flag' => 'radial-gradient(circle at 40% 68%, #fff 0 12%, transparent 13%), radial-gradient(circle at 40% 30%, #fff 0 8%, transparent 9%), linear-gradient(#dc143c, #dc143c) 50% 50% / 84% 76% no-repeat, #003893',
+            'typography' => [
+                'apostrophe' => "\u{2019}",
+                'quotes' => [
+                    'open' => '“',
+                    'close' => '”',
+                ],
+            ],
         ],
         'nl_NL' => [
             'label' => 'Nederlands',
@@ -718,6 +779,16 @@ return [
                 ],
                 'forbidden_words' => ['ти', 'тебе', 'тобі', 'тобою', 'твій', 'твоя', 'твоє', 'твої', 'твого', 'твоєї', 'твоєму', 'твоїх', 'твою', 'твоїм', 'твоїми', 'твоєю'],
             ],
+        ],
+        'ur_PK' => [
+            'label' => 'اردو',
+            'region' => 'پاکستان',
+            'currency' => 'pkr',
+            /* Slashes, since a browser shows the parts of a date written with hyphens in reverse after Urdu letters. */
+            'date_format' => 'd/m/Y',
+            'number_format' => 'comma_dot',
+            'direction' => 'rtl',
+            'flag' => 'radial-gradient(circle at 70% 36%, #fff 0 7%, transparent 7%), radial-gradient(circle at 67% 42%, #01411c 0 24%, transparent 24%), radial-gradient(circle at 62% 50%, #fff 0 29%, transparent 29%), linear-gradient(to right, #fff 0 25%, #01411c 25%)',
         ],
         'uz_UZ' => [
             'label' => 'Oʻzbekcha',
